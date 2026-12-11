@@ -17,7 +17,7 @@ lfd3k-voice = { path = "../../voice" }
 # UdpPort (SimNet over UDP), the same one lfd3k-pcmodem uses.
 lfd3k-sim = { path = "../../sim" }
 # The window (MIT OR Apache-2.0). glow renderer only; no persistence.
-eframe = { version = "0.37", default-features = false, features = ["glow", "wayland", "x11"] }
+eframe = { version = "0.38", default-features = false, features = ["glow", "wayland", "x11"] }
 # The Simian logo (PNG decode only).
 png = "0.18"
 zeroize = "1"
