@@ -33,4 +33,4 @@ mdns-sd = { version = "0.22", default-features = false }
 [target.'cfg(windows)'.dependencies]
 cpal = "0.18"
 # Start-up errors in a message box (MessageBoxW): the release build has no console.
-windows-sys = { version = "0.61", features = ["Win32_UI_WindowsAndMessaging"] }
+windows-sys = { version = "0.101", features = ["Win32_UI_WindowsAndMessaging"] }
